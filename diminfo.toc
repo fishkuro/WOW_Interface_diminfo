@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: |cff777777dim|rinfo
+## Notes: Info Data Bar
+## Title-zhCN:diminfo 信息条
+## Notes-zhCN:显示玩家的一些信息在屏幕上
+## Author: Loshine, EK, 1.12 modify by 狗血编剧男
+## Version: C1.3
+## Dependencies: !Libs
+
+panel.lua
+Modules\Modules.xml
